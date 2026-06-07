@@ -1,6 +1,6 @@
 % =========================================
 % Face Detection using Viola-Jones Algorithm
-% Author: Your Name
+% Author: MD ROBIUL ISLAM
 % Description: Detects human faces in images
 %              using MATLAB's built-in detector
 % =========================================
