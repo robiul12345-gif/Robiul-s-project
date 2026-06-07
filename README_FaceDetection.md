@@ -49,5 +49,5 @@ face_detection_main
 - Works in real-time even on older hardware
 
 ## 👤 Author
-Your Name  
+MD ROBIUL ISLAM
 GitHub: https://github.com/robiul12345-gif
